@@ -1,0 +1,11 @@
+Model Information:
+* title:	McLaren F1
+* source:	https://sketchfab.com/3d-models/mclaren-f1-d96ebc208df54311964cad24f83e1656
+* author:	ᗩᒪE᙭. Kᗩ.🚗 (https://sketchfab.com/Alex.Ka.)
+
+Model License:
+* license type:	CC-BY-NC-4.0 (http://creativecommons.org/licenses/by-nc/4.0/)
+* requirements:	Author must be credited. No commercial use.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "McLaren F1" (https://sketchfab.com/3d-models/mclaren-f1-d96ebc208df54311964cad24f83e1656) by ᗩᒪE᙭. Kᗩ.🚗 (https://sketchfab.com/Alex.Ka.) licensed under CC-BY-NC-4.0 (http://creativecommons.org/licenses/by-nc/4.0/)

@@ -1,0 +1,8 @@
+{
+  "type": "module",
+  "dependencies": {
+    "@types/express": "^5.0.6",
+    "alipay-sdk": "^4.14.0",
+    "express": "^5.2.1"
+  }
+}

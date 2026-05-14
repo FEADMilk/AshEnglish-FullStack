@@ -1,0 +1,9 @@
+# .gitignore 文件配置
+# 忽略所有 node_modules 目录
+node_modules/
+# 忽略 VSCode 的设置文件
+# .vscode/
+# 忽略 claude 的配置文件
+.claude/
+# 忽略大模型api的配置文件
+key.*
